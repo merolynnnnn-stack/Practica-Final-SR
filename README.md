@@ -36,8 +36,7 @@
 12. [Enrutamiento dinámico OSPF autenticado](#12-enrutamiento-dinámico-ospf-autenticado)
 13. [Pruebas de caída y recuperación](#13-pruebas-de-caída-y-recuperación)
 14. [Archivos de configuración](#14-archivos-de-configuración)
-15. [Resultados obtenidos](#15-resultados-obtenidos)
-16. [Conclusión](#16-conclusión)
+15. [Conclusión](#16-conclusión)
 
 ---
 
@@ -901,39 +900,7 @@ No fue necesario desarrollar scripts de automatización, debido a que la configu
 
 ---
 
-## 15. Resultados obtenidos
-
-Durante el desarrollo del laboratorio se realizaron diferentes pruebas para comprobar el funcionamiento de cada componente de la infraestructura.
-
-| Requisito | Resultado |
-|---|---|
-| Direccionamiento basado en la matrícula | Satisfactorio |
-| Configuración de nombres de dispositivos | Satisfactorio |
-| Conectividad básica | Satisfactorio |
-| VLAN 10 y VLAN 20 | Satisfactorio |
-| Enlace troncal 802.1Q | Satisfactorio |
-| Router-on-a-stick | Satisfactorio |
-| Asignación automática mediante DHCP | Satisfactorio |
-| NAT en ambas sedes | Satisfactorio |
-| Rutas por defecto | Satisfactorio |
-| Conectividad entre direcciones WAN | Satisfactorio |
-| ISP sin rutas privadas | Satisfactorio |
-| Túnel GRE | Satisfactorio |
-| Ajuste de MTU y MSS | Satisfactorio |
-| Protección GRE mediante perfil IPsec | Satisfactorio |
-| Asociaciones de seguridad IPsec | Satisfactorio |
-| Captura de tráfico ESP | Satisfactorio |
-| Autenticación OSPF | Satisfactorio |
-| Aprendizaje dinámico de rutas | Satisfactorio |
-| Desaparición de rutas ante la caída | Satisfactorio |
-| Recuperación automática de rutas | Satisfactorio |
-| Restablecimiento de la conectividad | Satisfactorio |
-
-Los resultados obtenidos permiten comprobar que la infraestructura cumple con los objetivos técnicos establecidos para el laboratorio.
-
----
-
-## 16. Conclusión
+## 15. Conclusión
 
 Mediante el desarrollo de esta práctica se logró implementar una infraestructura de comunicación segura entre dos sedes, utilizando un túnel GRE protegido mediante IPsec y enrutamiento dinámico OSPF autenticado.
 
