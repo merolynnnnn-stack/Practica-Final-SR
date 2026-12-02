@@ -3,7 +3,7 @@
 
 ## Video demostrativo
 
-**Enlace del video:** Pendiente de publicación.
+**Enlace del video:** https://youtu.be/mIi2qoTiDAk
 
 ---
 
@@ -35,8 +35,8 @@
 11. [Protección del túnel mediante IPsec](#11-protección-del-túnel-mediante-ipsec)
 12. [Enrutamiento dinámico OSPF autenticado](#12-enrutamiento-dinámico-ospf-autenticado)
 13. [Pruebas de caída y recuperación](#13-pruebas-de-caída-y-recuperación)
-14. [Archivos de configuración](#14-archivos-de-configuración)
-15. [Conclusión](#16-conclusión)
+14. [Estructura del repositorio](#14-Estructura-del-repositorio)
+15. [Conclusión](#15-conclusión)
 
 ---
 
@@ -857,24 +857,7 @@ La prueba demuestra que OSPF responde automáticamente a los cambios de disponib
 
 ---
 
-## 14. Archivos de configuración
-
-Las configuraciones finales de los dispositivos de red se encuentran almacenadas en archivos independientes dentro de la carpeta configuraciones del repositorio.
-
-| Dispositivo | Archivo de configuración |
-|---|---|
-| R1-ISP-0827 | [Ver configuración de R1](configuraciones/R1-ISP-0827.txt) |
-| R2-SEDE-A-0827 | [Ver configuración de R2](configuraciones/R2-SEDE-A-0827.txt) |
-| R3-SEDE-B-0827 | [Ver configuración de R3](configuraciones/R3-SEDE-B-0827.txt) |
-| SW1-0827 | [Ver configuración de SW1](configuraciones/SW1-0827.txt) |
-
-Las configuraciones fueron obtenidas mediante el siguiente comando:
-
-```cisco
-show running-config
-```
-
-### Estructura del repositorio
+## 14. Estructura del repositorio
 
 ```text
 Practica-Final-SR/
